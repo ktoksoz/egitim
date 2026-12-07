@@ -39,6 +39,10 @@ tools/serve.py          yerel sunucu (Range destekli: ses ileri sarma denenebili
 tools/kapak.js          kapak görüntülerini çeker, slayt sayısını ölçer
 tools/sure.sh           anlatım seslerinin toplam süresini ölçer
 tools/og.html, og.js    paylaşım görselini üretir
+tools/llms.js           llms.txt, llms-full.txt ve llms/<ad>.md dosyalarını canlı siteden üretir
+llms.txt                yapay zekâ modelleri için site haritası (https://llmstxt.org)
+llms/<ad>.md            her eğitimin slayt metinleri, düz Markdown
+llms-full.txt           bütün eğitimlerin metni tek dosyada
 ```
 
 Derleme yok, takip ya da çerez yok. Yazı tipi Newsreader (Google Fonts, SIL OFL 1.1).
@@ -85,3 +89,15 @@ Kapak görüntüleri eğitimlerin kendi sitelerinden alınmıştır; her eğitim
 Önerilen atıf:
 
 > Koray Toksöz, *Eğitimler*, https://egitim.koraytoksoz.com, CC BY 4.0
+
+## llms.txt
+
+`llms.txt`, yapay zekâ modellerine ve ajanlarına sitenin düz Markdown haritasını verir ([llmstxt.org](https://llmstxt.org)). Her eğitimin slayt metinleri (başlık, metin, "Daha fazla", "Dene") `llms/<ad>.md` dosyasına, hepsi birden `llms-full.txt`'ye yazılır; demolar yalnızca slayttaki tarifleriyle girer, sunucu notları alınmaz. Betik eğitimleri canlı siteden başsız tarayıcıyla okur. Bir eğitim yayına çıktıktan sonra yeniden üretip ana sayfayı yükleyin:
+
+```
+NODE_PATH=<playwright-core'un bulunduğu node_modules> node tools/llms.js            # hepsi
+NODE_PATH=... node tools/llms.js elektronik                                          # yalnız biri
+NODE_PATH=... node tools/llms.js http://localhost:8813                               # yerel kopyadan
+tools/deploy.sh
+```
+

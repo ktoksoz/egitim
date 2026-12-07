@@ -11,13 +11,16 @@
 
 # Metin dosyalarını sıkıştırarak gönder (jpg ve mp3 zaten sıkıştırılmış, dokunma)
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript text/javascript application/json image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/markdown application/javascript text/javascript application/json image/svg+xml
 </IfModule>
 
 # Doğru içerik türleri
 AddType audio/mpeg .mp3
 AddType application/javascript .js
 AddDefaultCharset utf-8
+# llms.txt ve llms/<ad>.md: yapay zekâ modelleri için düz metin (tools/llms.js üretir)
+AddType text/markdown .md
+AddCharset utf-8 .md .txt
 
 # Önbellek
 <IfModule mod_headers.c>
@@ -28,6 +31,10 @@ AddDefaultCharset utf-8
   # CSS ve JS: index.html'deki ?v= etiketi değişince yenisi indirilir
   <FilesMatch "\.(css|js)$">
     Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # llms.txt ve Markdown kopyaları: bir gün sakla
+  <FilesMatch "\.(txt|md)$">
+    Header set Cache-Control "public, max-age=86400"
   </FilesMatch>
   # Kapak görüntüleri ve simgeler: bir gün sakla, sonra kontrol et
   <FilesMatch "\.(jpg|png|svg)$">

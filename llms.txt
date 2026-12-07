@@ -1,0 +1,29 @@
+# Eğitimler · Koray Toksöz
+
+> Her konuyu, her slaytta elle oynanabilen bir deneyle ve Türkçe sesli anlatımla anlatan ücretsiz, açık kaynaklı etkileşimli sunumlar: yapay zekâ, elektronik, radyo, antenler, mors, müzik teorisi, gitar, klarnet, şan ve felsefe.
+
+Bütün eğitimler Türkçedir ve tarayıcıda çalışır; kurulum, üyelik, takip ya da çerez yoktur. Her eğitim https://egitim.koraytoksoz.com/<ad>/ adresindedir; slaytlara #<slayt-id> ile doğrudan gidilebilir. Aşağıdaki bağlantılar her eğitimin slayt metinlerini düz Markdown olarak verir (deneyler yalnızca tarifleriyle). İçerik CC BY 4.0, kod MIT lisanslıdır. Hazırlayan: Koray Toksöz.
+
+## Teknoloji
+
+- [Nörondan Dil Modeline: Yapay zekâ ve sinir ağları](https://egitim.koraytoksoz.com/llms/yz.md): Bir beyin hücresinin mikroskop altındaki ilk çiziminden sohbet eden dil modellerine: uzman sistemler, tek bir nöronun öğrenmesi, XOR duvarı, rakam tanıyan bir ağ ve büyük dil modelleri. 31 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/yz/
+- [Elektrondan Bilgisayara: Elektronik ve bilgisayarın temelleri](https://egitim.koraytoksoz.com/llms/elektronik.md): Bir pil, bir direnç ve bir LED'den transistörlere, mantık kapılarına, hafızaya ve program çalıştıran basit bir bilgisayara. Her sayfada canlı bir devre var. 61 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/elektronik/
+- [Dalgadan Sayıya: Yazılım tanımlı radyo ve IQ verisi](https://egitim.koraytoksoz.com/llms/sdr.md): Bir radyo istasyonunun sesi nasıl sayılara dönüşür, sayılardan nasıl yeniden sese döner? Örneklemeden I ve Q'ya, spektrumdan alıcının içine ve modülasyona. 35 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/sdr/
+- [Kablodan Boşluğa: Antenler, iletim hatları ve empedans](https://egitim.koraytoksoz.com/llms/anten.md): Kablodaki dalgadan yansımaya, Smith abağında empedans uydurmaktan antenin dalgayı boşluğa salmasına. Arka plandaki alanlar çizim değil, canlı hesap. 35 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/anten/
+- [Sinyalden Sohbete: Mors alfabesini kulakla öğrenmek](https://egitim.koraytoksoz.com/llms/mors.md): Noktanın ve çizginin ritminden telgrafın tarihine, sinyalin fiziğinden anahtarla göndermeye ve telsizde bir görüşmeye. Koch ve Farnsworth alıştırmaları, düz ve iambik anahtar, mikrofonla mors çözücü. 33 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/mors/
+
+## Müzik
+
+- [Titreşimden Şarkıya: Müzik teorisi](https://egitim.koraytoksoz.com/llms/muzik.md): Havadaki bir kıpırtı nasıl ezgiye, akora ve ritme dönüşür? Sesin fiziğinden makamlara, beşliler çemberinden aksak usullere; her slaytta dinleyip çalarak. 38 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/muzik/
+- [Telden Şarkıya: Gitarı sıfırdan öğrenmek](https://egitim.koraytoksoz.com/llms/gitar.md): Akorttan ilk akorlara, strum desenlerinden klavyedeki notalara, pentatonik kutulardan CAGED sistemine. Tarayıcıda çalan bir gitar, mikrofonlu akort aleti ve her gün dönülecek çalışma araçları. 43 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/gitar/
+- [Nefesten Taksime: Türk müziğinde Sol klarnet](https://egitim.koraytoksoz.com/llms/klarnet.md): İlk sesten parmak pozisyonlarına, koma perdelerinden makamlara ve usullere, oradan Gamzedeyim'e ve taksime. Fiziksel modelle çalan bir klarnet, koma akort aleti ve usul metronomu. 41 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/klarnet/
+- [Mırıltıdan Ezgiye: Şan ve doğru perdede söylemek](https://egitim.koraytoksoz.com/llms/san.md): Sesin nasıl çıktığından nefese ve ısınmaya, perde eşlemeden ses aralığına, vibratodan makam perdelerine. Mikrofonla sesiniz nota defterine çizilir; ses hiçbir yere gönderilmez. 43 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/san/
+
+## Felsefe
+
+- [Bilgelik Sevgisi: Felsefe tarihi ve büyük sorular](https://egitim.koraytoksoz.com/llms/felsefe.md): Milet kıyısında sorulan bir sorudan bugünün yapay zekâ tartışmalarına: kronolojik bir zaman yolculuğu ve kendi sezginizi sınayan düşünce deneyleri. 68 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/felsefe/
+
+## Optional
+
+- [Bütün eğitimlerin tam metni](https://egitim.koraytoksoz.com/llms-full.txt): yukarıdaki dosyaların hepsi tek dosyada
+- [Ana sayfa](https://egitim.koraytoksoz.com/): eğitimlerin kartlarla listesi
