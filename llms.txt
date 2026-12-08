@@ -11,6 +11,7 @@ Bütün eğitimler Türkçedir ve tarayıcıda çalışır; kurulum, üyelik, ta
 - [Dalgadan Sayıya: Yazılım tanımlı radyo ve IQ verisi](https://egitim.koraytoksoz.com/llms/sdr.md): Bir radyo istasyonunun sesi nasıl sayılara dönüşür, sayılardan nasıl yeniden sese döner? Örneklemeden I ve Q'ya, spektrumdan alıcının içine ve modülasyona. 35 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/sdr/
 - [Kablodan Boşluğa: Antenler, iletim hatları ve empedans](https://egitim.koraytoksoz.com/llms/anten.md): Kablodaki dalgadan yansımaya, Smith abağında empedans uydurmaktan antenin dalgayı boşluğa salmasına. Arka plandaki alanlar çizim değil, canlı hesap. 35 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/anten/
 - [Sinyalden Sohbete: Mors alfabesini kulakla öğrenmek](https://egitim.koraytoksoz.com/llms/mors.md): Noktanın ve çizginin ritminden telgrafın tarihine, sinyalin fiziğinden anahtarla göndermeye ve telsizde bir görüşmeye. Koch ve Farnsworth alıştırmaları, düz ve iambik anahtar, mikrofonla mors çözücü. 33 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/mors/
+- [Yıldızdan Mevkiye: Göksel seyir: gökten konum bulmak](https://egitim.koraytoksoz.com/llms/seyir.md): Gök küresinden Polinezyalı yol buluculara ve Harrison'ın saatine; sekstant, almanak ve kesişim yöntemiyle denizde, elle yapılmış kadran ve yapay ufukla karada üç yıldızdan mevki. Çevrimdışı hesap aracı ve yazdırılabilir formlar. 45 slayt. Etkileşimli sunum: https://egitim.koraytoksoz.com/seyir/
 
 ## Müzik
 
