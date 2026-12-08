@@ -22,6 +22,7 @@ EGITIMLER=(
   felsefe:felsefe
   san:san
   mors:mors
+  seyir:seyir
 )
 
 YEREL=""

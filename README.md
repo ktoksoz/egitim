@@ -20,6 +20,7 @@ Her eğitim ayrı bir projedir: kendi deposu, kendi yerel klasörü ve kendi yay
 | [/felsefe/](https://egitim.koraytoksoz.com/felsefe/) | Bilgelik Sevgisi | Felsefe tarihi ve büyük sorular | [felsefe](https://github.com/ktoksoz/felsefe) |
 | [/klarnet/](https://egitim.koraytoksoz.com/klarnet/) | Nefesten Taksime | Türk müziğinde Sol klarnet | [nefesten-taksime](https://github.com/ktoksoz/nefesten-taksime) |
 | [/mors/](https://egitim.koraytoksoz.com/mors/) | Sinyalden Sohbete | Mors alfabesini kulakla öğrenmek | [sinyalden-sohbete](https://github.com/ktoksoz/sinyalden-sohbete) |
+| [/seyir/](https://egitim.koraytoksoz.com/seyir/) | Yıldızdan Mevkiye | Göksel seyir: gökten konum bulmak | [yildizdan-mevkiye](https://github.com/ktoksoz/yildizdan-mevkiye) |
 
 Eski alt alan adları (yz.koraytoksoz.com vb.) bu adreslere yönlendirilir.
 
